@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/PredictiveTextEngine
+data/*.txt
+data/raw/
+Predicti.*/
+*.tlog
+x64/
+Debug/
+.vs/
