@@ -1,12 +1,13 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
-
-/.vs/PredictiveTextEngine
-data/*.txt
-data/raw/
-Predicti.*/
-*.tlog
-x64/
-Debug/
+# Visual Studio
 .vs/
+Debug/
+Release/
+x64/
+*.user
+*.suo
+*.tlog
+
+# Data: ignore big corpora, keep the small notes file
+data/*.txt
+!data/notes.txt
+data/raw/
