@@ -1,6 +1,13 @@
+# Visual Studio
 .vs/
 Debug/
 Release/
 x64/
 *.user
 *.suo
+*.tlog
+
+# Data: ignore big corpora, keep the small notes file
+data/*.txt
+!data/notes.txt
+data/raw/
